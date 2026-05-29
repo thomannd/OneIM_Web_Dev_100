@@ -26,7 +26,7 @@
 
 export const environment = {
   production: true,
-  clientUrl: '',
+  clientUrl: 'https://d9srv22.pam.unisys-bern.ch/ApiServer',
   appName: 'qer-app-portal',
   appVersion: '1.0.0',
 };

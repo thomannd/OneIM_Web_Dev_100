@@ -1,0 +1,31 @@
+<div class="identities-page">
+  <h1>Identities</h1>
+
+  <input
+    class="search-box"
+    placeholder="Search by name or department…"
+    [(ngModel)]="searchTerm"
+  />
+
+  <div *ngIf="loading" class="state-msg">Loading…</div>
+  <div *ngIf="error" class="state-msg error">{{ error }}</div>
+
+  <table *ngIf="!loading && !error">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Department</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let identity of filtered">
+        <td>{{ identity.DisplayName }}</td>
+        <td>{{ identity.Department || '—' }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div *ngIf="!loading && filtered.length === 0 && !error" class="state-msg">
+    No results found.
+  </div>
+</div>
