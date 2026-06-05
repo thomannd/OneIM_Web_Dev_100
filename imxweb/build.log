@@ -1,0 +1,83 @@
+﻿
+> imxweb@10.0.0 nx:build-all
+> npx nx run-many -t build
+
+
+[7m[1m[36m NX [39m[22m[27m  [36mRunning target [1mbuild[22m for 22 projects:[39m
+
+[2m-[22m qbm-app-landingpage
+[2m-[22m qer-app-pwdportal
+[2m-[22m qer-app-portal
+[2m-[22m custom-app
+[2m-[22m aad
+[2m-[22m aob
+[2m-[22m apc
+[2m-[22m att
+[2m-[22m cpl
+[2m-[22m dpr
+[2m-[22m hds
+[2m-[22m iqc
+[2m-[22m olg
+[2m-[22m pol
+[2m-[22m qam
+[2m-[22m qbm
+[2m-[22m qer
+[2m-[22m rmb
+[2m-[22m rms
+[2m-[22m rps
+[2m-[22m sac
+[2m-[22m tsb
+
+[2m[36m[39m[22m
+
+[2m> [22m[2mnx run[22m qbm:build
+
+[34mBuilding Angular Package[39m
+[37m[39m
+[37m------------------------------------------------------------------------------[39m
+[37mBuilding entry point 'qbm'[39m
+[37m------------------------------------------------------------------------------[39m
+- Compiling with Angular sources in full compilation mode.
+[31mX [ERROR] Can't find stylesheet to import.[39m
+[31m  Γò╖[39m
+[31m1 Γöé @use '@elemental-ui/core/src/styles/_eui_palette.scss' as eui;[39m
+[31m  Γöé ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[39m
+[31m  Γò╡[39m
+[31m  projects\qbm\src\lib\data-tiles\data-tile.component.scss 1:1  root stylesheet [plugin angular-sass][39m
+[31m[39m
+[31m[39m
+[31m├ù[39m Compiling with Angular sources in full compilation mode.
+[1m[31mAn error has occuried while processing C:\OneIM_Web_Dev\OneIM_Web_Dev_100\imxweb\projects\qbm\src\lib\data-tiles\data-tile.component.scss.[39m[22m
+
+[2m[31m[39m[22m
+
+[7m[1m[31m NX [39m[22m[27m  [31mRunning target [1mbuild[22m for 22 projects failed[39m
+
+[2mTasks not run because their dependencies failed or --nx-bail=true:[22m
+
+[2m-[22m qbm-app-landingpage:build
+[2m-[22m qer-app-pwdportal:build
+[2m-[22m qer-app-portal:build
+[2m-[22m custom-app:build
+[2m-[22m aad:build
+[2m-[22m aob:build
+[2m-[22m apc:build
+[2m-[22m att:build
+[2m-[22m cpl:build
+[2m-[22m dpr:build
+[2m-[22m hds:build
+[2m-[22m iqc:build
+[2m-[22m olg:build
+[2m-[22m pol:build
+[2m-[22m qam:build
+[2m-[22m qer:build
+[2m-[22m rmb:build
+[2m-[22m rms:build
+[2m-[22m rps:build
+[2m-[22m sac:build
+[2m-[22m tsb:build
+
+[2mFailed tasks:[22m
+
+[2m-[22m qbm:build
+
