@@ -9,5 +9,5 @@
     "strictTemplates": true
   },
   "files": ["src/main.ts", "src/polyfills.ts"],
-  "include": ["projects/qer-app-portal/src/**/*.d.ts"]
+  "include": ["src/**/*.d.ts"]
 }

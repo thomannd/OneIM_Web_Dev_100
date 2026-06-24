@@ -19,7 +19,7 @@
   ],
   "scripts": {
     "ng": "ng",
-    "start": "ng serve --configuration development",
+    "start": "node scripts/start.js",
     "start:remote-dev": "ng serve -c remote-dev",
     "start:remote-qs": "ng serve -c remote-qs",
     "build": "ng build",
