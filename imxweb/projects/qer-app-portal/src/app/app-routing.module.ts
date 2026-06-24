@@ -53,6 +53,12 @@ const routes: Routes = [
     canActivate: [RouteGuardService],
     resolve: [RouteGuardService],
   },
+  {
+    path: 'custom-identities',
+    loadChildren: () => import('./custom-identities.module').then((m) => m.CustomIdentitiesModule),
+    canActivate: [RouteGuardService],
+    resolve: [RouteGuardService],
+  },
   { path: '**', redirectTo: 'dashboard' },
 ];
 

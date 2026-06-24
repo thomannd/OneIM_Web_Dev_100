@@ -4,7 +4,8 @@ import { IdentitiesService, Identity } from '../identities.service';
 @Component({
   selector: 'app-identities-list',
   templateUrl: './identities-list.component.html',
-  styleUrls: ['./identities-list.component.scss']
+  styleUrls: ['./identities-list.component.scss'],
+  standalone: false,
 })
 export class IdentitiesListComponent implements OnInit {
 

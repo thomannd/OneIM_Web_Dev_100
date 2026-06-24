@@ -45,7 +45,7 @@ import {
 import { ProjectConfigurationService, QerApiService, SettingsComponent, UserModelService } from 'qer';
 
 import { MatDialog } from '@angular/material/dialog';
-import { EuiTheme, EuiThemeService, EuiTopNavigationItem } from '@elemental-ui/core';
+import { EuiTheme, EuiThemeService, EuiTopNavigationItem, EuiTopNavigationItemType } from '@elemental-ui/core';
 import { ProjectConfig } from '@imx-modules/imx-api-qbm';
 import { ProfileSettings, QerProjectConfig } from '@imx-modules/imx-api-qer';
 import { getBaseHref, HEADLESS_BASEHREF } from './app.module';
@@ -126,6 +126,7 @@ export class AppComponent implements OnInit, OnDestroy {
 
           await this.applyProfileSettings();
           this.menuItems = await menuService.getMenuItems(systemInfo.PreProps ?? [], features, true, config, groups);
+          this.addCustomIdentitiesMenuItem();
           // Close the splash screen that opened in app service initialisation
           // Needs to close here when running in containers (auth skipped)
           splash.close();
@@ -216,5 +217,29 @@ export class AppComponent implements OnInit, OnDestroy {
     } catch (error) {
       this.errorHandler.handleError(error);
     }
+  }
+
+  private addCustomIdentitiesMenuItem(): void {
+    const customRoute = 'custom-identities';
+    const exists = this.menuItems?.some((item) => item.url === customRoute);
+
+    if (exists) {
+      return;
+    }
+
+    this.menuItems = [
+      ...(this.menuItems ?? []),
+      {
+        type: EuiTopNavigationItemType.RouterLink,
+        text: 'Custom identities',
+        url: customRoute,
+        routerLinkActiveOptions: {
+          matrixParams: 'exact',
+          queryParams: 'exact',
+          paths: 'subset',
+          fragment: 'exact',
+        },
+      },
+    ];
   }
 }
