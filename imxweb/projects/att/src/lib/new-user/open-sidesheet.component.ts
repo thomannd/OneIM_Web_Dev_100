@@ -33,7 +33,8 @@ import { NewUserComponent } from './new-user.component';
 
 @Component({
     template: '',
-    standalone: false
+    standalone: false,
+    host: { 'open-sidesheet': '' }
 })
 export class OpenSidesheetComponent implements OnInit {
   constructor(

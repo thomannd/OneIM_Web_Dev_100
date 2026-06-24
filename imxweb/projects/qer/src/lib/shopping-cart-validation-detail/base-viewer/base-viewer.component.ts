@@ -30,7 +30,8 @@ import { DetailsView } from '../details-view.interface';
 
 @Component({
     template: '',
-    standalone: false
+    standalone: false,
+    host: { 'base-viewer': '' }
 })
 export class BaseViewerComponent implements DetailsView, OnInit {
   public check: ICartItemCheck;
